@@ -1,0 +1,6 @@
+{
+  "name": "PCF Manager",
+  "description": "Petty Cash Fund (PCF) tracking and liquidity manager with digital scanner, table tracker, reimbursement batching, and transaction history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
